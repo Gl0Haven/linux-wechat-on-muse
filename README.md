@@ -68,7 +68,7 @@ Runtime state goes in `state/` (git-ignored); never commit `*.db`, `*.log`, or s
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Original work is licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). Third-party materials retain their own licenses and notices.
 
 ## Acknowledgements
 
